@@ -1,0 +1,9 @@
+{
+  "vault_path": "",
+  "upload_url": "",
+  "auth_header_name": "Authorization",
+  "auth_header_value": "",
+  "file_field_name": "image",
+  "request_timeout": 30,
+  "delete_local_after_upload": true
+}
